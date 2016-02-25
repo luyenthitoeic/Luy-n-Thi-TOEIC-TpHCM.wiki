@@ -23,7 +23,7 @@ Ngoài ra, **trung tâm tiếng Anh NEWSKY** còn thực hiện các chính sác
 * Lớp dạy kèm luyện thi TOEIC tại nhà hoặc trung tâm cho học viên: Bám sát tiến trình dạy và học của thầy và trò.
 * Giảm học phí đối với các bạn Sinh viên, học viên có hoàn cảnh khó khăn.
 
-**Lien hệ:** 090 999 0130 để được thầy/cô tư vấn miễn phí về khóa học.
+**Liên hệ:** 090 999 0130 để được thầy/cô tư vấn miễn phí về khóa học.
 **Địa chỉ:** 292 Âu Cơ, Phường 10, Quận Tân Bình, TpHCM (nằm trong Nhà Thiếu Nhi Quận Tân Bình, TpHCM. Ngay ngã tư Âu Cơ - Lạc Long Quân)
 
 **Tham khảo:** [tiếng Anh giao tiếp](http://newsky.edu.vn/tieng-anh-nguoi-lon/anh-van-giao-tiep-quoc-te/)
